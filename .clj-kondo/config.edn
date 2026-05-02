@@ -1,0 +1,2 @@
+{:linters {:unresolved-symbol {:exclude [(press-logic.fatigue/with-temporal-squad)]}}
+ :lint-as {press-logic.fatigue/with-temporal-squad clj-kondo.lint-as/def-catch-all}}
