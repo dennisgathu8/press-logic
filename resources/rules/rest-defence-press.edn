@@ -1,0 +1,19 @@
+{:rule/id         :press/rest-defence
+ :rule/name       "Rest Defence Press Trigger"
+ :rule/description
+ "Press valid when: ball in defensive third, high
+  risk of concession, fatigue threshold strict.
+  Requires players to be fresh — pressing when
+  fatigued in the defensive third is high risk."
+ :rule/conditions [{:condition/type  :zone
+                    :condition/zones [:zone01 :zone02
+                                      :zone03 :zone04
+                                      :zone05 :zone06]
+                    :condition/field :event/zone}
+                   {:condition/type  :pressure
+                    :condition/value true
+                    :condition/field :event/under-pressure}
+                   {:condition/type  :fatigue
+                    :condition/threshold 0.4
+                    :condition/field :player/fatigue-idx}]
+ :rule/weight     0.90}

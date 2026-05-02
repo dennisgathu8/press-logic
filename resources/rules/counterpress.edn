@@ -1,0 +1,24 @@
+{:rule/id         :press/counter
+ :rule/name       "Counterpressing Trigger"
+ :rule/description
+ "Press valid immediately after possession loss:
+  ball in middle or attacking third, event within
+  5 seconds of turnover, pressing player fatigue
+  below threshold. The 5-second window is the
+  Gegenpressing principle — opponent is disorganised
+  immediately after winning the ball."
+ :rule/conditions [{:condition/type  :zone
+                    :condition/zones [:zone07 :zone08
+                                      :zone09 :zone10
+                                      :zone11 :zone12
+                                      :zone13 :zone14
+                                      :zone15 :zone16
+                                      :zone17 :zone18]
+                    :condition/field :event/zone}
+                   {:condition/type  :turnover-window
+                    :condition/seconds 5
+                    :condition/field :event/second}
+                   {:condition/type  :fatigue
+                    :condition/threshold 0.65
+                    :condition/field :player/fatigue-idx}]
+ :rule/weight     0.80}

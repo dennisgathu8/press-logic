@@ -1,0 +1,15 @@
+{;; press-logic configuration
+ ;; ─────────────────────────────────────────────────────────
+ ;; All paths must come from environment variables.
+ ;; This file documents the expected config shape only.
+ ;;
+ ;; TEMPORAL_SQUAD_XTDB_PATH — path to temporal-squad's
+ ;;   XTDB data directory (contains tx-log, doc-store,
+ ;;   index-store subdirectories)
+ ;;
+ ;; STATSBOMB_DATA_PATH — path to StatsBomb open data
+ ;;   root directory (contains events/ subdirectory)
+ ;;
+ ;; See SECURITY.md for rules on path handling.
+ ;; ─────────────────────────────────────────────────────────
+ :press-logic/version "0.1.0-SNAPSHOT"}

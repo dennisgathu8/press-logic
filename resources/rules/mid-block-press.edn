@@ -1,0 +1,19 @@
+{:rule/id         :press/mid-block
+ :rule/name       "Mid Block Press Trigger"
+ :rule/description
+ "Press valid when: ball in middle third, defensive
+  shape is compact, no passing lane available.
+  Used to force backward passes and reset opponent
+  build-up."
+ :rule/conditions [{:condition/type  :zone
+                    :condition/zones [:zone07 :zone08
+                                      :zone09 :zone10
+                                      :zone11 :zone12]
+                    :condition/field :event/zone}
+                   {:condition/type  :pressure
+                    :condition/value true
+                    :condition/field :event/under-pressure}
+                   {:condition/type  :fatigue
+                    :condition/threshold 0.6
+                    :condition/field :player/fatigue-idx}]
+ :rule/weight     0.65}

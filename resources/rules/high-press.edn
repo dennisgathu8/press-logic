@@ -1,0 +1,23 @@
+{:rule/id         :press/high
+ :rule/name       "High Press Trigger"
+ :rule/description
+ "Press valid when: ball in attacking or middle third,
+  defensive line above halfway, ball carrier under
+  pressure, and pressing player fatigue below threshold.
+  Designed to win the ball high and generate
+  high-quality chances."
+ :rule/conditions [{:condition/type  :zone
+                    :condition/zones [:zone13 :zone14
+                                      :zone15 :zone16
+                                      :zone17 :zone18
+                                      :zone07 :zone08
+                                      :zone09 :zone10
+                                      :zone11 :zone12]
+                    :condition/field :event/zone}
+                   {:condition/type  :pressure
+                    :condition/value true
+                    :condition/field :event/under-pressure}
+                   {:condition/type  :fatigue
+                    :condition/threshold 0.7
+                    :condition/field :player/fatigue-idx}]
+ :rule/weight     0.85}
