@@ -197,3 +197,7 @@ StatsBomb open data is provided for non-commercial research and educational purp
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
+
+## Contributors
+
+- **Dennis Gathu** ([@dennisgathu8](https://github.com/dennisgathu8)) - Sole Contributor
