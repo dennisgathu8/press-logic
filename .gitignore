@@ -1,0 +1,17 @@
+.env
+*.secret
+.creds/
+secrets/
+target/
+.nrepl-port
+*.class
+node_modules/
+.lein-repl-history
+*.jar
+*.DS_Store
+.lein-env
+.lein-failures
+xtdb-data/
+data/
+*.mv.db
+*.trace.db
