@@ -1,0 +1,17 @@
+[
+  {"index": 1, "type": "Shot", "minute": 5, "second": 12, "zone": "zone14", "under_pressure": true, "player": {"id": 101, "name": "Amara Diallo"}, "location": [95.0, 40.0], "shot": {"statsbomb_xg": 0.15}},
+  {"index": 2, "type": "Shot", "minute": 12, "second": 33, "zone": "zone15", "under_pressure": false, "player": {"id": 202, "name": "Keza Ndayisaba"}, "location": [100.0, 55.0], "shot": {"statsbomb_xg": 0.42}},
+  {"index": 3, "type": "Shot", "minute": 28, "second": 45, "zone": "zone17", "under_pressure": true, "player": {"id": 303, "name": "Tendai Moyo"}, "location": [108.0, 30.0], "shot": {"statsbomb_xg": 0.08}},
+  {"index": 4, "type": "Shot", "minute": 55, "second": 2, "zone": "zone13", "under_pressure": false, "player": {"id": 101, "name": "Amara Diallo"}, "location": [85.0, 20.0], "shot": {"statsbomb_xg": 0.22}},
+  {"index": 5, "type": "Shot", "minute": 78, "second": 19, "zone": "zone16", "under_pressure": true, "player": {"id": 202, "name": "Keza Ndayisaba"}, "location": [105.0, 65.0], "shot": {"statsbomb_xg": 0.55}},
+  {"index": 6, "type": "Pressure", "minute": 8, "second": 3, "zone": "zone09", "under_pressure": true, "player": {"id": 101, "name": "Amara Diallo"}, "location": [55.0, 35.0]},
+  {"index": 7, "type": "Pressure", "minute": 22, "second": 48, "zone": "zone14", "under_pressure": true, "player": {"id": 303, "name": "Tendai Moyo"}, "location": [90.0, 42.0]},
+  {"index": 8, "type": "Pressure", "minute": 40, "second": 15, "zone": "zone03", "under_pressure": true, "player": {"id": 202, "name": "Keza Ndayisaba"}, "location": [25.0, 50.0]},
+  {"index": 9, "type": "Pressure", "minute": 67, "second": 30, "zone": "zone11", "under_pressure": true, "player": {"id": 101, "name": "Amara Diallo"}, "location": [65.0, 55.0]},
+  {"index": 10, "type": "Pass", "minute": 15, "second": 20, "zone": "zone10", "under_pressure": false, "player": {"id": 202, "name": "Keza Ndayisaba"}, "location": [60.0, 45.0]},
+  {"index": 11, "type": "Pass", "minute": 33, "second": 55, "zone": "zone08", "under_pressure": true, "player": {"id": 101, "name": "Amara Diallo"}, "location": [50.0, 30.0]},
+  {"index": 12, "type": "Pass", "minute": 60, "second": 10, "zone": "zone12", "under_pressure": false, "player": {"id": 303, "name": "Tendai Moyo"}, "location": [70.0, 60.0]},
+  {"index": 13, "type": "Duel", "minute": 18, "second": 40, "zone": "zone07", "under_pressure": true, "player": {"id": 303, "name": "Tendai Moyo"}, "location": [45.0, 25.0]},
+  {"index": 14, "type": "Duel", "minute": 50, "second": 25, "zone": "zone05", "under_pressure": true, "player": {"id": 101, "name": "Amara Diallo"}, "location": [30.0, 40.0]},
+  {"index": 15, "type": "Carry", "minute": 72, "second": 8, "zone": "zone13", "under_pressure": false, "player": {"id": 202, "name": "Keza Ndayisaba"}, "location": [80.0, 15.0]}
+]
