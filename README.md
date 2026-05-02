@@ -1,5 +1,7 @@
 # press-logic
 
+[![CI](https://github.com/dennisgathu8/press-logic/actions/workflows/ci.yml/badge.svg)](https://github.com/dennisgathu8/press-logic/actions/workflows/ci.yml)
+
 **Tactical pressing rules as auditable data — core.logic evaluation with fatigue-aware pressing via XTDB.**
 
 *Project 3 of 5 in the [Clojure Sports Data Engineering Portfolio](https://github.com/dennisgathu8)*
